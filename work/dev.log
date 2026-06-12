@@ -1,0 +1,13 @@
+
+> econom-auto-service@1.0.0 dev
+> next dev --turbopack
+
+   ▲ Next.js 15.5.19 (Turbopack)
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.100.14:3000
+
+ ✓ Starting...
+ ✓ Ready in 1264ms
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s
+ GET / 200 in 4980ms
